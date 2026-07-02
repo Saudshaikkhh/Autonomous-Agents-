@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+.env/
+
+# Distribution / packaging
+.build/
+dist/
+build/
+*.egg-info/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Environment files
+.env
+
+# Output and generated files
+output/
+*.docx
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
